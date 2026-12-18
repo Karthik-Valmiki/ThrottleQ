@@ -1,0 +1,1 @@
+Project which build with GO-lang, with asynchronous worker to process job.
