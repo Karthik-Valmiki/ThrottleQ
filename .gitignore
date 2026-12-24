@@ -1,0 +1,18 @@
+# Secrets & local environment
+.env
+.env.local
+
+# Build artifacts
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Logs & OS noise
+*.log
+.DS_Store
+Thumbs.db
